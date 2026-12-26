@@ -1,0 +1,83 @@
+body {
+    background-color: black;
+    color : whitesmoke;
+    height: 100vh;
+}
+
+nav { 
+    border: 1px solid rgb(139, 139, 139);
+    gap: 5px;
+    border-radius : 4px;
+    max-width: 920px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin : auto;
+}
+
+.logo {
+    /* display: block;
+    margin : auto; */
+    height : 50px;
+    width  : 50px;
+}
+
+.Container {
+    background-color: rgb(190, 57, 57);
+    border: 1px solid grey;
+    color: aliceblue;
+    padding: 5px 10px;
+    margin : auto;
+    max-width: 900px;
+    height : 60vh;
+    display : flex;
+    flex-direction:column;
+    overflow-y: auto; 
+    /* margin-bottom: 20px;  */
+}
+
+.Message {
+    padding :0px 6px;
+    margin : 17px 2px;
+    font-size: 12px;
+    max-width : 70%;
+    background-color: rgb(22, 115, 22);
+    border  : 1px solid whitesmoke; 
+    border-radius : 6px;
+    box-sizing: border-box;
+}
+
+.right {
+    align-self: flex-end;
+    text-align: right;
+    background-color: rgb(22, 115, 22);
+}
+
+.left {
+    align-self: flex-start;
+    text-align: left;  
+    background-color: rgb(100, 102, 100);
+}
+
+#sendContainer {
+    display : flex;
+    align-items: center;
+    margin: auto;
+    max-width:920px;
+}
+
+.msgInp {
+    flex :1;
+    height: 30px;
+    width: 90%;
+    border: 1px solid black;
+    border-radius: 3px;
+}
+
+.Send-btn {
+    cursor : pointer;
+    padding: 8px 10px;
+    border: 1px solid black ;
+    border-radius  : 3px;
+    width: 10%;
+}
